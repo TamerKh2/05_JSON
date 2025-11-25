@@ -55,6 +55,7 @@ function renderSongs(songArray) {
 function deleteSong(id){
     if(confirm('Are you sure?')){
         songs = songs.filter(song=> song.id !==id);
-        saveAndRender
+        saveAndRender();
     }
 }
+
